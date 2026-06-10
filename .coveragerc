@@ -1,0 +1,19 @@
+[run]
+omit =
+    # Omit the test suite
+    ProjectApp/test_main.py
+    # Omit database configuration/setup
+    ProjectApp/database.py
+    # Omit any __init__.py files
+    */__init__.py
+
+[report]
+# Regex patterns for lines to exclude from consideration
+exclude_lines =
+    # Have to re-enable the standard pragma
+    pragma: no cover
+
+    # Don't complain if non-runnable code isn't run:
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    raise NotImplementedError

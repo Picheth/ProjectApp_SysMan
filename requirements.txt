@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+httpx
+pytest
+pytest-cov
+pytest-xdist
+mysqlclient
+alembic
+python-dotenv
+pydantic-settings
